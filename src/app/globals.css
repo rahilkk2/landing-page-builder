@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0d0d0d;
+  color: white;
+}
+
+::selection {
+  background: rgba(199, 155, 44, 0.35);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 999px;
+  border: 2px solid #0d0d0d;
+}
+
+[contenteditable="true"]:focus {
+  outline: 1px solid rgba(199, 155, 44, 0.55);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.design-resize-handle {
+  opacity: 0;
+  touch-action: none;
+  user-select: none;
+  transition: opacity 120ms ease, background 120ms ease, border-color 120ms ease;
+}
+
+.design-rnd-selected .design-resize-handle,
+.react-draggable:hover .design-resize-handle,
+.react-draggable-dragging .design-resize-handle,
+.react-resizable-resizing .design-resize-handle {
+  opacity: 1;
+}
+
+.design-resize-handle-corner {
+  width: 12px !important;
+  height: 12px !important;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+.design-resize-handle-tr {
+  right: -6px !important;
+  top: -6px !important;
+}
+
+.design-resize-handle-br {
+  right: -6px !important;
+  bottom: -6px !important;
+}
+
+.design-resize-handle-bl {
+  left: -6px !important;
+  bottom: -6px !important;
+}
+
+.design-resize-handle-tl {
+  left: -6px !important;
+  top: -6px !important;
+}
+
+.design-resize-handle-top,
+.design-resize-handle-bottom {
+  height: 6px !important;
+}
+
+.design-resize-handle-left,
+.design-resize-handle-right {
+  width: 6px !important;
+}
